@@ -1,0 +1,10 @@
+.container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.title {
+  font-family: sans-serif;
+  font-family: 80px;
+  text-align: center;
+}
